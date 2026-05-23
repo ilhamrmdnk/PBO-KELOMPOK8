@@ -1,4 +1,3 @@
-// Exception handling selesai
 import java.util.Scanner;
 
 public class ValidasiUmur {
@@ -22,3 +21,4 @@ public class ValidasiUmur {
         input.close();
     }
 }
+//TESTT
